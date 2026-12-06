@@ -1,0 +1,31 @@
+{
+  "episode": 1,
+  "seed": 42,
+  "steps": 600,
+  "elapsed_seconds": 211.5154855909932,
+  "success": false,
+  "diagnostic": "cube not lifted",
+  "final_distance_m": 0.18215856485936502,
+  "maximum_cube_height_m": 0.425,
+  "nonzero_commands": 583,
+  "per_channel_min": [
+    -0.30000001192092896,
+    -0.30000001192092896,
+    -0.30000001192092896,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0
+  ],
+  "per_channel_max": [
+    0.30000001192092896,
+    0.30000001192092896,
+    0.30000001192092896,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ]
+}
