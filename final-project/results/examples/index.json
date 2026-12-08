@@ -1,0 +1,154 @@
+[
+  {
+    "video": "results/examples/baseline-base-60000-60003.mp4",
+    "seed": 60003,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.07620608293336445,
+    "min_grasp_distance_m": 0.028689713483201797,
+    "min_goal_xy_error_m": 0.002517622396606669,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": 0.005476658082355423,
+      "xy_goal_error_m": 0.03174777080097274,
+      "grasp_distance_m": 0.31112544005262677,
+      "upright_cosine": -0.00012338179635499572,
+      "min_finger_opening_m": 0.03615237510390222,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/baseline-base-60000-60004.mp4",
+    "seed": 60004,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.07643492113544531,
+    "min_grasp_distance_m": 0.028638208603020264,
+    "min_goal_xy_error_m": 0.0015910953974982358,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": 0.0043574603974248505,
+      "xy_goal_error_m": 0.023688921423401232,
+      "grasp_distance_m": 0.31961147967735243,
+      "upright_cosine": 0.0003495184364925505,
+      "min_finger_opening_m": 0.021940573636229047,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/proprio-base-60000-60001.mp4",
+    "seed": 60001,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.11598020238946977,
+    "min_grasp_distance_m": 0.02359148495683301,
+    "min_goal_xy_error_m": 0.01940063382810783,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": -0.005955306281567985,
+      "xy_goal_error_m": 0.16623804177784568,
+      "grasp_distance_m": 0.19037087220529555,
+      "upright_cosine": 0.9999992675509966,
+      "min_finger_opening_m": 0.032429479926416656,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/proprio-base-60000-60002.mp4",
+    "seed": 60002,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.10703925163454192,
+    "min_grasp_distance_m": 0.024855302913008224,
+    "min_goal_xy_error_m": 0.006754096150673896,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": -0.00811861188046592,
+      "xy_goal_error_m": 0.17729422455159807,
+      "grasp_distance_m": 0.20133024921366255,
+      "upright_cosine": 0.0008319967941941564,
+      "min_finger_opening_m": 0.032883057023650505,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/proprio-locked_test-0-60000-60000.mp4",
+    "seed": 60000,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.09706965087042924,
+    "min_grasp_distance_m": 0.04041274068437214,
+    "min_goal_xy_error_m": 0.00783645209907409,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": -0.00494675960532287,
+      "xy_goal_error_m": 0.10060318991124424,
+      "grasp_distance_m": 0.16864047649683295,
+      "upright_cosine": 0.999999991225979,
+      "min_finger_opening_m": 0.031180979911123816,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/proprio-locked_test-1-60000-60000.mp4",
+    "seed": 60000,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.10640676942385369,
+    "min_grasp_distance_m": 0.023201535179348236,
+    "min_goal_xy_error_m": 0.006925545984220146,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": -0.00811866464105171,
+      "xy_goal_error_m": 0.1291308834764264,
+      "grasp_distance_m": 0.2737270309757761,
+      "upright_cosine": 0.0008318163789096528,
+      "min_finger_opening_m": 0.03523780265740104,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/robust-locked_test-0-60000-60001.mp4",
+    "seed": 60001,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.10787957885342186,
+    "min_grasp_distance_m": 0.02567835102265617,
+    "min_goal_xy_error_m": 0.023921899185932714,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": -0.008118611880465865,
+      "xy_goal_error_m": 0.14601439248013806,
+      "grasp_distance_m": 0.11608824678851366,
+      "upright_cosine": 0.0008319967941899931,
+      "min_finger_opening_m": -0.000865065983549712,
+      "stable_steps": 0
+    }
+  },
+  {
+    "video": "results/examples/robust-locked_test-0-60000-60007.mp4",
+    "seed": 60007,
+    "failure": "timeout",
+    "steps": 1000,
+    "max_lift_m": 0.10890872984851147,
+    "min_grasp_distance_m": 0.025493825406898082,
+    "min_goal_xy_error_m": 0.020938891820101398,
+    "peak_stable_steps": 0,
+    "final": {
+      "step": 1000,
+      "lift_m": -0.005992808787541326,
+      "xy_goal_error_m": 0.10049132499326079,
+      "grasp_distance_m": 0.19482095971096985,
+      "upright_cosine": 0.9999999047843658,
+      "min_finger_opening_m": 0.03347638994304986,
+      "stable_steps": 0
+    }
+  }
+]

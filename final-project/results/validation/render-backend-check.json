@@ -1,0 +1,9 @@
+{
+  "seed": 80002,
+  "steps": 80,
+  "frames": 4,
+  "max_abs_state_component_difference": 0.005243537947535515,
+  "max_abs_reward_difference": 0.0005758707655231787,
+  "rgb_mean_abs_difference_0_255": 0.48471749811035525,
+  "rgb_fraction_absolute_difference_gt_10": 0.002255763416477702
+}

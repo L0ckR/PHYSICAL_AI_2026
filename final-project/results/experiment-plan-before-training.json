@@ -1,0 +1,37 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "source_commit": "413f46ba1709aa52bfe90ddf2d148661032fb087",
+  "primary_metric": "successful episodes / 50 under ordinary full resets, 1000 actions max, deterministic policy; report numerator and Wilson 95% interval",
+  "split": {
+    "train_demo_first_seed": 1000, "validation_demo_first_seed": 10000,
+    "augmented_train_first_seed": 20000, "augmented_validation_first_seed": 30000,
+    "development_first_seed": 50000, "locked_test_first_seed": 60000,
+    "n_rollouts": 50, "model_training_seed": 0
+  },
+  "comparisons": [
+    {"id":"ppo-lr","question":"Does reducing the last PPO stage learning rate preserve stable placement?","control":"official unchanged 28-stage calibrated recipe, stage_027 LR 0.0002","treatment":"same verified parent stage_026, last stage LR 0.0001","held_fixed":"all other stage parameters, reset banks and weights before stage_027","decision":"Choose higher development SR among variants with at least 40/50 successes; ties use official control. If neither passes, stop before collecting data and declare additional development before seeing final seeds."},
+    {"id":"bc-modality","question":"Does joint state improve imitation in closed loop?","control":"RGB-only CNN","treatment":"same BC architecture with 16-D proprioceptive input","held_fixed":"100 training and 20 validation expert demonstrations, Adam lr 0.0003, batch size 64, 30 epochs, seed 0","selection":"minimum validation action error per arm; assess closed-loop SR separately"},
+    {"id":"bc-data","question":"Does training on more complete episodes help?","control":"first 25 successful whole trajectories in the deterministic base training set","treatment":"all 100 successful trajectories","held_fixed":"proprioceptive BC, validation set, seed 0, batches of 64, 30 epochs; report differing numbers of updates"},
+    {"id":"bc-robustness","question":"Which isolated shifts degrade closed-loop SR and does training on varied scenes recover it?","control":"proprioceptive BC trained on 100 base episodes, first measured on the base scene, then after a single change in camera field of view, diffuse light intensity or table colour","treatment":"proprioceptive BC trained on 100 training-bank episodes and validated on 20 separate validation-bank episodes; compare against the control on each of the same scenes","held_fixed":"one selected PPO expert, episode counts, optimizer, epochs, model seed and architecture; same episode starts, task and success rule for each comparison","gate":"For every altered training or validation configuration require expert SR >= 0.80 on 50 development episodes. For a failed setting, halve its shift from the base setting, document replacement, and re-test only on the development seeds."}
+  ],
+  "scenes": {
+    "base": {"fovy":48,"diffuse":[0.85,0.85,0.85],"table_rgba":[0.62,0.58,0.5,1]},
+    "train": [
+      {"camera":{"overview":{"fovy":[46]}}},{"camera":{"overview":{"fovy":[50]}}},
+      {"light":{"key_light":{"diffuse":[0.72,0.72,0.72]}}},{"light":{"key_light":{"diffuse":[0.94,0.94,0.94]}}},
+      {"geom":{"table_top":{"rgba":[0.5,0.52,0.57,1]}}},{"geom":{"table_top":{"rgba":[0.67,0.54,0.43,1]}}}
+    ],
+    "development": [
+      {"camera":{"overview":{"fovy":[49]}}},
+      {"light":{"key_light":{"diffuse":[0.78,0.78,0.78]}}},
+      {"geom":{"table_top":{"rgba":[0.58,0.57,0.56,1]}}}
+    ],
+    "locked_test": [
+      {"camera":{"overview":{"fovy":[51]}}},
+      {"light":{"key_light":{"diffuse":[0.68,0.68,0.68]}}},
+      {"geom":{"table_top":{"rgba":[0.48,0.53,0.61,1]}}}
+    ]
+  },
+  "reporting": "Report failure categories from the evaluator and inspect representative failing trajectories. Do not select or refit models using locked-test outcomes; show negative and positive results."
+}

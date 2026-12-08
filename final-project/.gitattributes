@@ -1,0 +1,16 @@
+* text=auto
+*.sh text eol=lf
+*.png binary
+*.npz binary
+*.pt binary
+*.ts binary
+
+# Preserve the original bytes hashed by the training and preregistration logs.
+physical_ai/env.py -text
+physical_ai/scenes.py -text
+physical_ai/rl.py -text
+physical_ai/curriculum.py -text
+configs/ppo_calibrated.json -text
+configs/experiment_plan.json -text
+assets/reset_states/** -text
+results/experiment-plan-before-training.json -text

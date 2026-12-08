@@ -1,0 +1,42 @@
+{
+  "sha256": "df251dbf0a8945cef672b7bfdb66f941721ec1a2c49aca0a9ad469aff1a8c94c",
+  "node": {
+    "id": "stage_011",
+    "robot": "ur5e",
+    "task": "cup_plate",
+    "train": {
+      "total_steps": 30000,
+      "n_steps": 512,
+      "n_envs": 6,
+      "seed": 0,
+      "learning_rate": 0.0001,
+      "ent_coef": 0.0001,
+      "reward_stage": "place",
+      "parameters": {},
+      "checkpoint_every": 100000,
+      "curriculum_bank": "assets/reset_states/ur5e_cup_plate_source_df07fc965843",
+      "curriculum_phase": 67,
+      "normal_fraction": 0.0,
+      "bounded_policy": true,
+      "reset_std": null,
+      "max_steps": 400
+    },
+    "reference_checkpoint_sha256": "ddad94667ca0684267c4f17b128d4a21e0d15574d110d7cc81ed65964eb269a8",
+    "reference_code": {
+      "environment_sha256": "1155838dabc5da2ea4fcb3e243f0c47ad539a4af969fc47319d0afc31225df7b",
+      "scenes_sha256": "b95f6c6f19060386f879b38de02f2f24dc56f5bbf365d922f99b6ac2937001ac",
+      "reward_version": 3,
+      "trainer_sha256": null,
+      "policy_source_sha256": null
+    },
+    "resume_from": "stage_010"
+  },
+  "parent_sha256": {
+    "resume_from": "0567ed0f34f6435011080c83a0a8682dafac7fd759484d3afcd53e850dcd6c9f"
+  },
+  "bank_sha256": "d4b130b8d270ef6e920a5887e63c3580bd39eba5e545bdfb0b5e98e5f4c0e7fa",
+  "scenes_sha256": "6b5cdc47f0a9f43fcffdfdca61f3f344f87f7291aa332b59d71fbae183eb753c",
+  "env_sha256": "f58584687cefa4f1f0e4524376c1ab0e7dc8fde88e61e5e0fe640c311fafef94",
+  "trainer_sha256": "a6923ffcad288898c2a1d43df5f65087a42434740f017db2526610586a7d137a",
+  "policy_sha256": "3b88e40ddc09504675702b82f6b4a43bb6267ca16a1d11c112c13514e2e0fee7"
+}

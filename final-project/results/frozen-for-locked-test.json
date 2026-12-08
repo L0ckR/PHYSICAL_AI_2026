@@ -1,0 +1,33 @@
+{
+  "time_utc": "2026-12-08T17:05:08.181519+00:00",
+  "models": {
+    "selected-expert": {
+      "path": "artifacts/ur5e/cup_plate/rl/last.zip",
+      "sha256": "b44e327ecc8515e97eab9bb615ae1d3fc341f94d3ab1c918775e84346d3631c6"
+    },
+    "baseline": {
+      "path": "artifacts/ur5e/cup_plate/baseline/best.ts",
+      "sha256": "ff8ee9c9d73214d01ad0399d88d82a4881191d445898628fa45e3208b32afd00"
+    },
+    "proprio": {
+      "path": "artifacts/ur5e/cup_plate/proprio/best.ts",
+      "sha256": "c00d06ea5bfed4a082e1179a3e85ae5e72c197d7fce100e5d2bb49bdf7cbb4d9"
+    },
+    "proprio-25": {
+      "path": "artifacts/ur5e/cup_plate/comparisons/proprio-25/best.ts",
+      "sha256": "62712b8b475caba0dfa09ad33e4df2916391390c512b4637dc09a8663a4576a1"
+    },
+    "robust": {
+      "path": "artifacts/ur5e/cup_plate/robust/best.ts",
+      "sha256": "14880a5cc7170633098afede6e9f5fb98eb1695f422fae55e8777171dcf71a7d"
+    },
+    "ppo": {
+      "path": "artifacts/ur5e/cup_plate/rl/last.zip",
+      "sha256": "b44e327ecc8515e97eab9bb615ae1d3fc341f94d3ab1c918775e84346d3631c6"
+    },
+    "ppo-low-lr": {
+      "path": "artifacts/ur5e/cup_plate/comparisons/ppo-low-lr/last.zip",
+      "sha256": "501f61a817680c12707d728dbbfd0c4f007a3680e30dd7ee00aea95973266335"
+    }
+  }
+}
