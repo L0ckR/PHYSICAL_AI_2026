@@ -54,3 +54,9 @@ python inference.py --checkpoint course_reference/bc_10k/last.pt --model bc --ep
 | RL-эксперт | 49/50 | [Журнал](results/mujoco311-rl.txt) |
 | BC 10k, лучший по MSE | 41/50 | [Журнал](results/mujoco311-ref10k-best.txt) |
 | BC 10k, последняя эпоха | 47/50 | [Журнал](results/mujoco311-ref10k-last.txt) |
+
+## Собственный BC на 1 000 демонстрациях
+
+На Kaggle восстановили состояние модели и Adam после эпохи 35 и завершили эпоху 100. Лучший по MSE чекпоинт выбран на эпохе 97, валидационная MSE 0.036268. На 50 парных стартах с seed 999 BC доставил куб в 39 эпизодах, RL-эксперт — в 49.
+
+[Журнал обучения](results/bc-1k-training.txt) · [Оценка BC](results/bc-1k-rollouts.txt) · [Оценка RL](results/kaggle-rl-rollouts.txt) · [Чекпоинты для инференса](checkpoints/own_bc_1k/)
