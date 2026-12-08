@@ -1,0 +1,4 @@
+first,second,both,first_only,second_only,neither
+both_mlp,image_mlp,0,2,0,48
+both_mlp,proprio_mlp,0,2,1,47
+both_mlp,both_identity,1,1,6,42

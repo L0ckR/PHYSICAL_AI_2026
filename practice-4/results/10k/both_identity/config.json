@@ -1,0 +1,19 @@
+{
+  "train": {
+    "episodes": 10000,
+    "frames": 455314,
+    "weights_sha256": "d63eafa07a6e32a39d328e364f8c9f89d671444ecc7f02aa0f7eb8882af3dd29"
+  },
+  "eval": {
+    "episodes": 200,
+    "frames": 9322,
+    "weights_sha256": "d63eafa07a6e32a39d328e364f8c9f89d671444ecc7f02aa0f7eb8882af3dd29"
+  },
+  "obs_mode": "both",
+  "proprio_encoder_type": "identity",
+  "frozen_encoder": true,
+  "epochs": 100,
+  "batch_size": 64,
+  "lr": 0.0001,
+  "seed": 42
+}
