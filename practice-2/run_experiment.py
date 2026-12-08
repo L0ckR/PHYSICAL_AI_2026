@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REWARD_CHANGES = {
     "baseline": None,
+    "baseline_151": None,
     "half_iterations": None,
     "box_target_strong": ("box_target", 40.0),
     "qpos_strong": ("robot_target_qpos", 30.0),
@@ -35,6 +36,7 @@ def main():
     parser.add_argument("--terminal-guard", action="store_true",
                         help="Zero a nonfinite reward only on an already terminal simulation failure")
     parser.add_argument("--checkpoint", type=Path)
+    parser.add_argument("--evaluation-device", choices=("cpu", "cuda:0"), default="cpu")
     args = parser.parse_args()
     name = args.experiment
     label = name + ("_guard" if args.terminal_guard else "")
@@ -87,10 +89,13 @@ def main():
         if not checkpoints:
             raise RuntimeError("No training checkpoint available.")
         checkpoint = max(checkpoints, key=lambda path: int(path.stem.split("_")[-1]))
-    run_logged(
-        [sys.executable, "-u", "inference.py", "--checkpoint", str(checkpoint.resolve()),
-         "--episodes", "10", "--seed", "42", "--record", "evaluation.mp4"],
-        directory / "evaluation.txt", directory, env)
+    inference_args = [sys.executable, "-u", "inference.py", "--checkpoint", str(checkpoint.resolve()),
+                      "--episodes", "10", "--seed", "42", "--record", "evaluation.mp4"]
+    if args.evaluation_device:
+        inference_args += ["--device", args.evaluation_device]
+        if args.evaluation_device == "cpu":
+            env["JAX_PLATFORMS"] = "cpu"
+    run_logged(inference_args, directory / "evaluation.txt", directory, env)
 
 
 if __name__ == "__main__":

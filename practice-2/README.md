@@ -22,3 +22,15 @@
 ![Кривые обучения и расстояние до цели](results/training_and_distance.png)
 
 [Чекпоинты](checkpoints/)
+
+## Повторная оценка
+
+Подготовьте окружение и ассеты из [практики 1](../practice-1/). Пример проверки самостоятельного эксперимента на сохранённой модели.
+
+```bash
+cd practice-2
+source ../practice-1/activate_panda.sh
+"$PANDA_PYTHON" run_experiment.py no_target_reward     --source ../practice-1/course --num-envs 4096 --baseline-iters 151     --evaluate-only --evaluation-device cpu --terminal-guard     --checkpoint checkpoints/no_target_reward/model_150.pt
+```
+
+Оценку ставьте в копии рабочего каталога, если хотите сохранить поставляемое видео без перезаписи.

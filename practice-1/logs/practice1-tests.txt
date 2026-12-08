@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspace
+plugins: anyio-4.16.0, platformdirs-4.12.4
+collected 8 items
+
+tests/test_env.py .....                                                  [ 62%]
+tests/test_train.py ...                                                  [100%]
+
+=============================== warnings summary ===============================
+../usr/local/lib/python3.10/dist-packages/jaxopt/__init__.py:59
+  /usr/local/lib/python3.10/dist-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+    warnings.warn(
+
+tests/test_env.py::test_observation_size
+tests/test_env.py::test_reset
+tests/test_env.py::test_step
+tests/test_train.py::test_wrapper_creates
+tests/test_train.py::test_short_training
+tests/test_train.py::test_short_training
+  /usr/local/lib/python3.10/dist-packages/mujoco_playground/_src/mjx_env.py:143: DeprecationWarning: nconmax will be deprecated in mujoco-mjx>=3.5. Use naconmax instead.
+    data = mjx.make_data(
+
+tests/test_env.py::test_step
+tests/test_train.py::test_short_training
+  /usr/local/lib/python3.10/dist-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+    return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 8 passed, 9 warnings in 136.51s (0:02:16) ===================
